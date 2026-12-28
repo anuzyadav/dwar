@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dwar: a door without a password</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <section>
+    <h1>Dwar <span lang="ne">द्वार</span></h1>
+    <p id="lead">A door without a password. Your fingerprint, face or PIN is the key, and it never leaves your device.</p>
+    <form id="out">
+      <label for="name">Your name</label>
+      <input id="name" maxlength="40" autocomplete="username webauthn">
+      <button type="submit">Make a passkey</button>
+      <button type="button" id="login" class="plain">I have one, let me in</button>
+    </form>
+    <div id="in" hidden>
+      <button type="button" id="another">Add another passkey</button>
+      <button type="button" id="logout" class="plain">Leave</button>
+    </div>
+    <p id="say" role="status"></p>
+    <footer>Developed by <a href="https://www.instagram.com/anuzz_yadu/" rel="noopener">Anuz Yadav</a></footer>
+  </section>
+  <div id="gate" aria-hidden="true"><p id="hello"></p><i></i><i></i></div>
+</main>
+</body>
+</html>
